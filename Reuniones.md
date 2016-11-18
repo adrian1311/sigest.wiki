@@ -157,10 +157,12 @@ https://github.com/adrian1311/sigest
 Configuración de nueva cuenta en GITHUB
 
 Configuración de Eclipse y repositorio GIT para enlazar con nueva cuenta GITHUB
-Redacción del documento explicativo de las razones que nos han llevado a trasladar el proyecto a una nueva cuenta en GITHUB
+**Redacción del documento explicativo** de las razones que nos han llevado a trasladar el proyecto a una nueva cuenta en GITHUB
 
 https://docs.google.com/document/d/1dBRxCk9hrxTfMUh7J-FkYPxTEotCPHV_saQ5qz6kVAM/edit?ts=582eec51
 
-Actualización de la nueva cuenta de GITHUB con la mejora del proyecto previamente subido a la antigua cuenta
+**Actualización** de la nueva cuenta de GITHUB con la mejora del proyecto previamente subido a la antigua cuenta
 Realizar el tercer commit del proyecto en la nueva cuenta GITHUB
 Creación de un ACTA para incluir todas las reuniones obviadas, no recogidas en documento apropiado.
+
+**Diagrama de clases correspondiente a la 4ª Iteracion** - https://drive.google.com/open?id=0B76wMAzRUsQxVDFWbGVwT3JHdGM
