@@ -145,3 +145,6 @@ Diagrama de clases correspondiente a la tercera iteracion (Tercer caso de uso) -
 
 Hemos creado un documento anexo con las dudas que nos han surgido al hacer el segundo commit:
 https://docs.google.com/document/d/1hjthibAQt2GaKAyJod1HFg4BT4hPnavUFvE_lwK-ZRk/edit
+
+18-Noviembre-2016
+--------------------------------------------------------------------------------------------------------------------------
