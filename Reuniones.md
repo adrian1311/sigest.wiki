@@ -158,6 +158,10 @@ Configuración de nueva cuenta en GITHUB
 
 Configuración de Eclipse y repositorio GIT para enlazar con nueva cuenta GITHUB
 Redacción del documento explicativo de las razones que nos han llevado a trasladar el proyecto a una nueva cuenta en GITHUB
+
+https://docs.google.com/document/d/1dBRxCk9hrxTfMUh7J-FkYPxTEotCPHV_saQ5qz6kVAM/edit?ts=582eec51
+
 Actualización de la nueva cuenta de GITHUB con la mejora del proyecto previamente subido a la antigua cuenta
 Realizar el tercer commit del proyecto en la nueva cuenta GITHUB
 Creación de un ACTA para incluir todas las reuniones obviadas, no recogidas en documento apropiado.
+https://docs.google.com/document/d/1dBRxCk9hrxTfMUh7J-FkYPxTEotCPHV_saQ5qz6kVAM/edit?ts=582eec51
