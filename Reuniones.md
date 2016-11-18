@@ -166,3 +166,5 @@ Realizar el tercer commit del proyecto en la nueva cuenta GITHUB
 Creación de un ACTA para incluir todas las reuniones obviadas, no recogidas en documento apropiado.
 
 **Diagrama de clases correspondiente a la 4ª Iteracion** - https://drive.google.com/open?id=0B76wMAzRUsQxVDFWbGVwT3JHdGM
+
+**ACTA** - https://docs.google.com/document/d/1_Uclbh-bQA4MUctRYpLHEDlCWVFIvnWjHciCWkILpRM/edit#
