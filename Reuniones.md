@@ -33,6 +33,7 @@ Todas las reuniones en las que se toquen puntos relacionados con la evolución d
 Para consultas puntuales también se ha creado un grupo en la aplicación WhatsApp con los números personales de los integrantes del grupo.
 
 4-Octubre-2016
+--------------------------------------------------------------------------------------------------------------------------
 
 Reunidos los componentes del grupo Sigest en la Biblioteca Universitaria para abordar la segunda reunión donde se discutirán las actividades previstas para hoy y se revisaran los trabajos a realizar para la proxima reunión. Cabe destacar que durante el transcurso de la reunión hay problemas con la conexión de red.
 
@@ -50,6 +51,7 @@ Miguel: "Creacion y Dimensionamiento de una empresa de desarrollo de software"
 Pedro: "Busqueda de recursos economicos para que la empresa sea sostenible en el tiempo"
 
 11-Octubre-2016
+--------------------------------------------------------------------------------------------------------------------------
 
 Reunidos los componentes del grupo Sigest en la ALU para abordar la tercera reunión donde se discutirán evaluaran las actividades previstas para hoy y se revisaran los trabajos a realizar para la proxima reunión.
 
@@ -67,6 +69,7 @@ Joaquin: "Realización de Requisitos y Casos de Uso"
 Pedro: "Revisión y Documentación de Estándares"
 
 18-Octubre-2016
+--------------------------------------------------------------------------------------------------------------------------
 
 Ciudad Real a 18/10/2016
 
@@ -81,6 +84,7 @@ En relación a la forma en la que se publicaban las actas de las reuniones de ca
 ACTA https://docs.google.com/document/d/1vN5Ek1I9Qiz0k1E5ecyWGU6dxfoZZYUjaBt9lYZiiaw/edit
 
 20-Octubre-2016
+--------------------------------------------------------------------------------------------------------------------------
 
 Ciudad Real a 20/10/2016
 
@@ -100,6 +104,7 @@ Al pasarnos de la fecha estimada para el final del proyecto, hemos solapado recu
 Planificacion Horas 2ª Aprox - https://docs.google.com/spreadsheets/d/1Q5fGSUvYgaJtPvX2lqCHJMcl3-gM4wYxYaJGNSKTONQ/edit#gid=0
 
 25-Octubre-2016
+--------------------------------------------------------------------------------------------------------------------------
 
 Reunidos los componentes del grupo Sigest en la A.L.U. para revisar los puntos del dia y aprobar el acta de la reunión anterior.
 
@@ -117,6 +122,7 @@ Diagrama de clases 1ª Iteracion-
 https://drive.google.com/open?id=0B4RDJ6DIHXbRTnhlQTBmWEdNY2c
 
 01-Noviembre-2016
+--------------------------------------------------------------------------------------------------------------------------
 
 Hemos realizado el 1er commit correspondiente a la Iteracion 1.
 
@@ -129,6 +135,7 @@ Diagrama de clases 2ª Iteracion -
 https://drive.google.com/open?id=0B76wMAzRUsQxOEQ5Qk4wdXRGS28
 
 08-Noviembre-2016
+--------------------------------------------------------------------------------------------------------------------------
 
 Hemos realizado el 2º commit correspondiente a la Iteración 2 en la rama development.
 
