@@ -1,2 +1,2 @@
-
-((*Esta es la wiki de la empresa Sigest. Bienvenido !!*))
+Esta es la wiki de la empresa Sigest. 
+Bienvenido
